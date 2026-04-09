@@ -1,21 +1,20 @@
-<<<<<<< HEAD
-# Trash_Tracker
-تطبيق موبايل لادارة النفايات يتيح للمستخدمين رفع البلاغات عن مواقع تراكم النفايات بسهولة عبر تحميل الصورة والموقع
-=======
-# waste_app
+# Trash Tracker 
 
-A new Flutter project.
+A mobile application for waste management that allows users to easily report waste accumulation locations by uploading images and automatically detecting location.
 
-## Getting Started
+# Download the App
 
-This project is a starting point for a Flutter application.
+You can download the latest version of the application from the link below:
 
-A few resources to get you started if this is your first Flutter project:
+https://drive.google.com/drive/folders/14SG5p76wdgJ2-GFRjVXd9BdqKqlGHzLX?usp=sharing
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+# How to Use
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> 76ad802 (Upload Flutter project)
+1. Download the APK file to your mobile device  
+2. Install the application  
+3. Open the app and submit a report with image and location  
+4. Help keep your environment clean 
+
+
+
+
